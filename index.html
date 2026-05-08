@@ -183,12 +183,15 @@
     <section
       id="home"
       style="
-        background: url(img/bg/wedding2.jpg) center center no-repeat;
+        background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+          url(img/bg/wedding2.jpg);
+        background-position: center center;
+        background-repeat: no-repeat;
         background-size: cover;
       "
-      class="w-full h-[100%] pt-44 sm:pt-28"
+      class="relative min-h-screen pt-44 sm:pt-28 overflow-hidden flex items-center justify-center"
     >
-      <div class="hero">
+      <div class="hero mt-[-30px]">
         <img
           src="img/element/flower.png"
           alt=""
@@ -220,40 +223,9 @@
           09 November 2023
         </p>
       </div>
-      <svg
-        class="waves1"
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 24 150 28"
-        preserveAspectRatio="none"
-      >
-        <defs>
-          <path
-            id="gentle-wave"
-            d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"
-          />
-        </defs>
-        <g class="parallax">
-          <use
-            xlink:href="#gentle-wave"
-            x="48"
-            y="0"
-            fill="rgba(243,244,246,0.7)"
-          />
-          <use
-            xlink:href="#gentle-wave"
-            x="48"
-            y="3"
-            fill="rgba(229,231,235,0.7)"
-          />
-          <use
-            xlink:href="#gentle-wave"
-            x="48"
-            y="5"
-            fill="rgba(209,213,219,0.4)"
-          />
-          <use xlink:href="#gentle-wave" x="48" y="7" fill="#ffffff" />
-        </g>
-      </svg>
+      <div
+        class="absolute bottom-0 left-0 w-full h-[220px] bg-gradient-to-b from-transparent via-black/40 to-white"
+      ></div>
     </section>
 
     <!-- COUPLE -->
@@ -770,7 +742,7 @@
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 20 20"
-            fill="#3D3132"
+            fill="#111111"
           >
             <path
               fill-rule="evenodd"
