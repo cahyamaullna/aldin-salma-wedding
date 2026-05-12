@@ -141,3 +141,58 @@ $(document).ready(function () {
     guest = decodeURIComponent(guest);
     $("#guestName").text(guest);
 });
+
+// ===============================
+// COUNTDOWN
+// ===============================
+const daysEl = safeQuery("#days");
+const hoursEl = safeQuery("#hours");
+const minutesEl = safeQuery("#minutes");
+const secondsEl = safeQuery("#seconds");
+
+// tanggal acara
+const weddingDate = new Date("June 02, 2026 08:00:00").getTime();
+
+function updateCountdown() {
+    const now = new Date().getTime();
+
+    const distance = weddingDate - now;
+
+    // kalau waktu habis
+    if (distance < 0) {
+        if (daysEl) daysEl.innerText = "00";
+        if (hoursEl) hoursEl.innerText = "00";
+        if (minutesEl) minutesEl.innerText = "00";
+        if (secondsEl) secondsEl.innerText = "00";
+        return;
+    }
+
+    const days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24)) /
+        (1000 * 60 * 60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000 * 60 * 60)) /
+        (1000 * 60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000 * 60)) / 1000
+    );
+
+    if (daysEl) daysEl.innerText = String(days).padStart(2, "0");
+    if (hoursEl) hoursEl.innerText = String(hours).padStart(2, "0");
+    if (minutesEl) minutesEl.innerText = String(minutes).padStart(2, "0");
+    if (secondsEl) secondsEl.innerText = String(seconds).padStart(2, "0");
+}
+
+// pertama kali jalan
+updateCountdown();
+
+// update tiap 1 detik
+setInterval(updateCountdown, 1000);
