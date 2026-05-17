@@ -179,52 +179,65 @@
     <!-- HOME -->
 
     <section
-      id="home"
-      style="
-        background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
-          url(img/bg/wedding2.jpg);
-        background-position: center center;
-        background-repeat: no-repeat;
-        background-size: cover;
-      "
-      class="relative min-h-screen pt-44 sm:pt-28 overflow-hidden flex items-center justify-center"
+  id="home"
+  class="relative min-h-screen overflow-hidden flex items-center justify-center"
+>
+  <!-- VIDEO BACKGROUND -->
+  <video
+    autoplay
+    muted
+    loop
+    playsinline
+    class="absolute top-0 left-0 w-full h-full object-cover z-0"
+  >
+    <source src="img/bg/video.mp4" type="video/mp4" />
+  </video>
+
+  <!-- OVERLAY -->
+  <div class="absolute inset-0 bg-black/45 z-10"></div>
+
+  <!-- CONTENT -->
+  <div
+    class="relative z-20 flex flex-col items-center justify-center text-center px-4"
+  >
+    <img
+      src="img/element/flower.png"
+      alt=""
+      class="w-[100px] sm:w-[150px] mb-3"
+    />
+
+    <h4
+      class="text-white font-semibold text-[16px] sm:text-[25px]"
+      style="text-shadow: 4px 4px 8px rgba(0,0,0,.8)"
     >
-      <div class="hero mt-[-30px]">
-        <img
-          src="img/element/flower.png"
-          alt=""
-          class="m-auto w-[100px] sm:w-[150px]"
-        />
-        <h4
-          class="text-white text-center font-semibold text-[16px] sm:text-[25px]"
-          style="text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.8)"
-        >
-          The Wedding Of
-        </h4>
+      The Wedding Of
+    </h4>
 
-        <h1
-          class="text-white text-center font-regular text-[60px] sm:text-[80px] md:text-[100px]"
-          style="
-            font-family: 'Passions Conflict', cursive;
-            text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.9);
-          "
-        >
-          Aldin & Salma
-        </h1>
+    <h1
+      class="text-white font-regular text-[60px] sm:text-[80px] md:text-[100px] leading-none"
+      style="
+        font-family: 'Passions Conflict', cursive;
+        text-shadow: 3px 3px 12px rgba(0,0,0,.9);
+      "
+    >
+      Aldin & Salma
+    </h1>
 
-        <hr class="m-auto border-[2px] border-[#fff] w-[16%] shadow-lg" />
+    <hr class="border-[2px] border-white w-[120px] my-5" />
 
-        <p
-          class="text-center text-white font-semibold pt-10"
-          style="text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.8)"
-        >
-          02 Juni 2026
-        </p>
-      </div>
-      <div
-        class="absolute bottom-0 left-0 w-full h-[220px] bg-gradient-to-b from-transparent via-black/40 to-white"
-      ></div>
-    </section>
+    <p
+      class="text-white font-semibold"
+      style="text-shadow: 4px 4px 8px rgba(0,0,0,.8)"
+    >
+      02 Juni 2026
+    </p>
+  </div>
+
+  <!-- BOTTOM GRADIENT -->
+  <div
+    class="absolute bottom-0 left-0 w-full h-[220px] bg-gradient-to-b from-transparent via-black/40 to-white z-10"
+  ></div>
+</section>
 
     <!-- COUPLE -->
     <section id="couple" class="couple z-10">
@@ -425,11 +438,13 @@
               class="line2 mt-8 h-[50px] m-auto border-[1px] border-slate-800"
             />
             <p class="tmpt text-slate-800 m-auto mt-8 m-auto text-center">
-              KUA<br /> Ciawi
+              KUA<br />
+              Ciawi
             </p>
           </div>
           <p class="text-slate-800 text-center italic mt-5">
-            09:00 - Selesai <br />Girangsari RT.03/08, Kel. Harjasari, Kec. Bogor Selatan, Kota Bogor
+            09:00 - Selesai <br />Girangsari RT.03/08, Kel. Harjasari, Kec.
+            Bogor Selatan, Kota Bogor
           </p>
         </div>
         <div class="card2 bg-gray-100 h-[300px] rounded-lg shadow-lg">
@@ -455,11 +470,13 @@
               class="line2 mt-8 h-[50px] m-auto border-[1px] border-slate-800"
             />
             <p class="tmpt text-slate-800 m-auto mt-8 m-auto text-center">
-              Kediaman<br /> Wanita
+              Kediaman<br />
+              Wanita
             </p>
           </div>
           <p class="text-slate-800 text-center italic mt-5">
-            11:00 - 17:00 <br />Girangsari RT.03/08, Kel. Harjasari, Kec. Bogor Selatan, Kota Bogor
+            11:00 - 17:00 <br />Girangsari RT.03/08, Kel. Harjasari, Kec. Bogor
+            Selatan, Kota Bogor
           </p>
         </div>
       </div>
@@ -711,7 +728,16 @@
             >
               Maps
             </h1>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3962.8919312400913!2d106.84102247499409!3d-6.660313593334528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMzknMzcuMSJTIDEwNsKwNTAnMzcuMCJF!5e0!3m2!1sen!2sid!4v1778569231947!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="mt-[120px] h-[300px] w-[100%]"></iframe>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3962.8919312400913!2d106.84102247499409!3d-6.660313593334528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMzknMzcuMSJTIDEwNsKwNTAnMzcuMCJF!5e0!3m2!1sen!2sid!4v1778569231947!5m2!1sen!2sid"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="mt-[120px] h-[300px] w-[100%]"
+            ></iframe>
           </div>
         </div>
       </div>
